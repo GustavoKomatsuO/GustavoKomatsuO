@@ -30,7 +30,7 @@ Tecnologias praticadas nos meus estudos e projetos. **Em aprofundamento:** Sprin
 | --- | --- |
 | **[Streaming de Música](https://github.com/KusKusDosKlan/streaming_de_musica)** | Projeto em equipe com estrutura inicial e documentação. Arquitetura com Java/Spring Boot, PHP, MySQL e React Native. **Em desenvolvimento; player e offline são etapas futuras.** |
 | **[Sistema de Biblioteca · Java e Spring](https://github.com/KusKusDosKlan/projetoBibliotecaEscolar)** | Sistema de gerenciamento de biblioteca com Java, Spring Boot, Spring Data JPA, MySQL e Thymeleaf, com cadastro de livros e controle de empréstimos. |
-| **SHINKA · e-commerce** | Projeto acadêmico com PHP, MySQL, catálogo, carrinho, consulta de CEP e painel administrativo. |
+| **[SHINKA · e-commerce](https://github.com/GustavoKomatsuO/shinka-ecommerce)** | Projeto acadêmico com PHP, MariaDB, catálogo, carrinho, consulta de CEP, pedidos e painel administrativo. **Checkout com pagamento simulado.** |
 | **[Java · DevDojo](https://github.com/GustavoKomatsuO/java-DevDojo-2026)** | Exercícios de lógica e POO: encapsulamento, métodos, sobrecarga, construtores e `static`, incluindo práticas com músicas. |
 
 **Outras práticas:** [HTML e CSS](https://github.com/GustavoKomatsuO/Atividades_html-css), [Bluetooth](https://github.com/GustavoKomatsuO/projeto_bluetooth) e [Shakespeare](https://github.com/GustavoKomatsuO/projeto_shakespeare).
