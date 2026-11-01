@@ -38,7 +38,7 @@ Tecnologias praticadas nos meus estudos e projetos. **Em aprofundamento:** Sprin
 ### Formação e aprendizado contínuo
 
 - **Técnico em Informática · Senac Minas** — em andamento, de março de 2025 a fevereiro de 2027.
-- **Maratona Java · DevDojo** — prática de fundamentos e orientação a objetos.
+- **[Maratona Java · DevDojo](https://github.com/GustavoKomatsuO/java-DevDojo-2026)** — prática de fundamentos e orientação a objetos.
 - **[Itaú — Java com Inteligência Artificial · DIO](https://github.com/GustavoKomatsuO/dio-itau-java-inteligencia-artificial)** — bootcamp em andamento.
 
 <details>
